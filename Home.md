@@ -2,9 +2,11 @@
 ***
 # **Diseño de software**
 
-Una vez que se analizan y especifican los requisitos, el diseño es la siguiente actividad técnica a realizar. 
+El diseño es la siguiente actividad técnica a realizar luego de la etapa de análisis y especificación los requisitos de software, es un proceso creativo de transformación del problema en una solución e independiente del modelo de proceso que se defina para el proyecto, en esta etapa se incluyen las características para calidad interna, externa y en uso del producto software. (Norma ISO 25010).
 
-Es un proceso creativo de transformación del problema en una solución, independiente del modelo de procesos que se defina.
+El diseño deberá implementar todos los requisitos explícitos del modelo de análisis y deberá ajustarse a los requeridos por el cliente. (Dueño del producto).
+
+El diseño tiene que ser una guía clara para el equipo de trabajo que implementa el producto de software, para el equipo de calidad de software (QA) y para el equipo que realiza el mantenimiento.
 
 **El diseño se centra en 4 áreas importantes:**
 1. Datos.
@@ -12,21 +14,13 @@ Es un proceso creativo de transformación del problema en una solución, indepen
 3. Interfaces.
 4. Componentes.
 
-El diseño es la etapa, en la que se fomenta la calidad. 
-
-Sin diseño se corre riesgo de construir un sistema inestable, y difícil de probar.
-
-El diseño deberá implementar todos los requisitos explícitos del modelo de análisis y deberá ajustarse a los requeridos por el cliente. 
-
-El diseño tiene que ser una guía comprensible para los que implementen el software y para los que den soporte al mismo.
-
 # Tipos de Diseño
 
 ## Diseño de datos: 
-Transforma el modelo del dominio obtenido del análisis, en estructuras de datos, objetos, relaciones, etc. 
+Transforma el modelo del dominio obtenido del análisis, en estructuras de datos, objetos y relaciones.  
 
-	Por ejemplo un diagrama de entidad relación.
-
+	Por ejemplo: Modelo de Datos, para bases de datos SQL y NoSQL .
+                     
 ## Diseño arquitectónico: 
 Define la relación entre los componentes más importantes del software para lograr los requisitos del sistema. 
 
@@ -96,12 +90,12 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
 
 **Cohesión** (Coherente): Un módulo es altamente cohesivo cuando lleva a cabo solo una tarea dentro del procedimiento y requiere poca interacción con el resto de los procedimientos. De lo contrario, es poco cohesivo cuando realiza tareas muy diferentes o sin relación entre ellas.
   * **Tipo de Cohesión**:
-    * Funcional: Cuando las sentencias de un mismo módulo están relacionadas en el desarrollo de una única función (alta cohesión).
-    * Coincidental (Casual): Cuando las tareas llevadas a cabo no están relacionadas o tienen poca relación (baja cohesión).
-    * Lógica: Cuando las sentencias se relacionan lógicamente.
-    * Temporal: Cuando las sentencias deben ejecutarse en el mismo intervalo de tiempo.
-    * Procedimental: Cuando las sentencias tienen que ejecutarse en un orden específico.
-    * Comunicacional: Cuando los elementos de procesamiento se centran en los datos de entrada y salida.
+    * **Funcional:** Cuando las sentencias de un mismo módulo están relacionadas en el desarrollo de una única función (alta cohesión).
+    * **Coincidental (Casual):** Cuando las tareas llevadas a cabo no están relacionadas o tienen poca relación (baja cohesión).
+    * **Lógica:** Cuando las sentencias se relacionan lógicamente.
+    * **Temporal:** Cuando las sentencias deben ejecutarse en el mismo intervalo de tiempo.
+    * **Procedimental:** Cuando las sentencias tienen que ejecutarse en un orden específico.
+    * **Comunicacional:** Cuando los elementos de procesamiento se centran en los datos de entrada y salida.
 
 **Acoplamiento:** Es la medida de interconexión entre los módulos. Existen diferentes niveles de acoplamiento:
     * Bajo: Acoplamiento de datos o de marca.
@@ -110,6 +104,6 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
 
 **Refinamiento:** El refinamiento es un proceso de elaboración. Con la abstracción son conceptos complementarios. La abstracción permite especificar procedimientos y datos sin considerar detalles de grado menor. El refinamiento ayuda a revelar los detalles de grado menor mientras se realiza el diseño.
 
-**Refactoring:** Es una técnica de reorganización que simplifica el diseño de un componente sin cambiar su función o comportamiento. Cuando se refactoriza se busca redudancias, elementos innecesarios, algoritmos o estructuras de datos que no aplican.
+**Refactoring:** Es una técnica de reorganización que simplifica el diseño de un componente sin cambiar su función o comportamiento. Cuando se refactoriza se busca redundancias, elementos innecesarios, algoritmos o estructuras de datos que no aplican.
 
 ***
