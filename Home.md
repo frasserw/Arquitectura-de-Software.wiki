@@ -42,16 +42,15 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
 # Criterios Técnicos.
 
 1. Un diseño deberá presentar una estructura arquitectónica que:
-* Se haya creado mediante patrones de diseño reconocidos.
+   * Se haya creado mediante patrones de diseño reconocidos.
+   * Que esté formado por componentes que exhiban características de buen diseño.
 
-2. Que esté formado por componentes que exhiban características de buen diseño.
-
-3. Un diseño deberá ser modular e independiente. 
+2. Un diseño deberá ser modular e independiente. 
 	El software deberá dividirse lógicamente en elementos 	que realicen funciones y subfunciones específicas.
 
-4. Un diseño deberá contener distintas representaciones de datos, arquitectura, interfaces y componentes.
+3. Un diseño deberá contener distintas representaciones de datos, arquitectura, interfaces y componentes.
 
-5. Un diseño deberá conducir a interfaces que reduzcan la complejidad de las conexiones entre módulos y con el entorno 
+4. Un diseño deberá conducir a interfaces que reduzcan la complejidad de las conexiones entre módulos y con el entorno 
    externo.
 	Debe comunicar de manera eficaz su significado.
 
@@ -88,16 +87,16 @@ Abstracción: La noción de abstracción permite concentrarse en un problema a u
 * Ocultamiento de información: La información que esta dentro de un módulo no es accesible a otros que no la necesiten. Con esto se mantiene la independencia de los mismos.
 * Independencia Funcional: Se mide mediante cohesión y el acoplamiento entre los módulos. Se busca alta cohesión y bajo acoplamiento.
 * Cohesión (Coherente): Un módulo es altamente cohesivo cuando lleva a cabo solo una tarea dentro del procedimiento y requiere poca interacción con el resto de los procedimientos. De lo contrario, es poco cohesivo cuando realiza tareas muy diferentes o sin relación entre ellas.
-* Tipo de Cohesión:
-  * Funcional: Cuando las sentencias de un mismo módulo están relacionadas en el desarrollo de una única función (alta cohesión).
-  * Coincidental (Casual): Cuando las tareas llevadas a cabo no están relacionadas o tienen poca relación (baja cohesión).
-  * Lógica: Cuando las sentencias se relacionan lógicamente.
-  * Temporal: Cuando las sentencias deben ejecutarse en el mismo intervalo de tiempo.
-  * Procedimental: Cuando las sentencias tienen que ejecutarse en un orden específico.
-  * Comuniacional: Cuando los elementos de procesamiento se centran en los datos de entrada y salida.
-  * Acoplamiento: Es la medida de interconexión entre los módulos. Existen diferentes niveles de acoplamiento:
+  * Tipo de Cohesión:
+    * Funcional: Cuando las sentencias de un mismo módulo están relacionadas en el desarrollo de una única función (alta cohesión).
+    * Coincidental (Casual): Cuando las tareas llevadas a cabo no están relacionadas o tienen poca relación (baja cohesión).
+    * Lógica: Cuando las sentencias se relacionan lógicamente.
+    * Temporal: Cuando las sentencias deben ejecutarse en el mismo intervalo de tiempo.
+    * Procedimental: Cuando las sentencias tienen que ejecutarse en un orden específico.
+    * Comunicacional: Cuando los elementos de procesamiento se centran en los datos de entrada y salida.
+* Acoplamiento: Es la medida de interconexión entre los módulos. Existen diferentes niveles de acoplamiento:
     * Bajo: Acoplamiento de datos o de marca.
     * Moderado: Acoplamiento de control.
-     * Alto: Acoplamiento común. externo o de contenido.
+    * Alto: Acoplamiento común. externo o de contenido.
 * Refinamiento: El refinamiento es un proceso de elaboración. Con la abstracción son conceptos complementarios. La abstracción permite especificar procedimientos y datos sin considerar detalles de grado menor. El refinamiento ayuda a revelar los detalles de grado menor mientras se realiza el diseño.
-* Refactoring: Es una técnica de reorganización que simplifica el diseño de un componente sin cambiar su función o comportamiento. Cuando se refactoriza se busca redudancias, elemenos innecesarios, algoritmos o estructuras de datos que no aplican.
+* Refactoring: Es una técnica de reorganización que simplifica el diseño de un componente sin cambiar su función o comportamiento. Cuando se refactoriza se busca redudancias, elementos innecesarios, algoritmos o estructuras de datos que no aplican.
