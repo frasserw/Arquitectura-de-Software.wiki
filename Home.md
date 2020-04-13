@@ -1,3 +1,5 @@
+
+***
 # **Diseño de software**
 
 Una vez que se analizan y especifican los requisitos, el diseño es la siguiente actividad técnica a realizar. 
@@ -100,3 +102,5 @@ Abstracción: La noción de abstracción permite concentrarse en un problema a u
     * Alto: Acoplamiento común. externo o de contenido.
 * Refinamiento: El refinamiento es un proceso de elaboración. Con la abstracción son conceptos complementarios. La abstracción permite especificar procedimientos y datos sin considerar detalles de grado menor. El refinamiento ayuda a revelar los detalles de grado menor mientras se realiza el diseño.
 * Refactoring: Es una técnica de reorganización que simplifica el diseño de un componente sin cambiar su función o comportamiento. Cuando se refactoriza se busca redudancias, elementos innecesarios, algoritmos o estructuras de datos que no aplican.
+
+***
