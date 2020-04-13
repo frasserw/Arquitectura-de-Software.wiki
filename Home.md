@@ -79,8 +79,8 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
 10. El diseño deberá revisarse para minimizar los errores conceptuales.
 
 ## Conceptos
-### Abstracción: ### La noción de abstracción permite concentrarse en un problema a un nivel de generalización sin tener en cuenta los detalles irrelevantes de implementación. Existen 2 tipos de abstracción:
-* Procedimental: Secuencia "nombrada" de instrucciones que tienen una funcionalidad específica. 
+**Abstracción:** La noción de abstracción permite concentrarse en un problema a un nivel de generalización sin tener en cuenta los detalles irrelevantes de implementación. Existen 2 tipos de abstracción:
+*** Procedimental**: Secuencia "nombrada" de instrucciones que tienen una funcionalidad específica. 
       Ej. Una función o procedimiento.
 * De Datos: Colección "nombrada" de datos que definen un objeto real. Por ejemplo, un registro que representa a una persona.
 * Arquitectura: Es la estructura general del software y las formas en que proporciona una integridad conceptual para un sistema.
