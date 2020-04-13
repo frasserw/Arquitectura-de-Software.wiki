@@ -85,11 +85,16 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
 2. De Datos: Colección de datos que definen un objeto real. Por ejemplo, un registro que representa a una persona.
 
 **Arquitectura:** Es la estructura general del software y las formas en que proporciona una integridad conceptual para un sistema.
+
 **Patrones:** Describe una estructura de diseño que resuelve un problema de diseño particular dentro de un contexto específico.
+
 **Modularidad:** El software se divide en componentes nombrados y abordados por separado, llamados frecuentemente módulos, que se integran para satisfacer los requisitos del problema.
+
 **Ocultamiento de información:** La información que esta dentro de un módulo no es accesible a otros que no la necesiten. Con esto se mantiene la independencia de los mismos.
-* Independencia Funcional: Se mide mediante cohesión y el acoplamiento entre los módulos. Se busca alta cohesión y bajo acoplamiento.
-* Cohesión (Coherente): Un módulo es altamente cohesivo cuando lleva a cabo solo una tarea dentro del procedimiento y requiere poca interacción con el resto de los procedimientos. De lo contrario, es poco cohesivo cuando realiza tareas muy diferentes o sin relación entre ellas.
+
+**Independencia Funcional:** Se mide mediante cohesión y el acoplamiento entre los módulos. Se busca alta cohesión y bajo acoplamiento.
+
+**Cohesión** (Coherente): Un módulo es altamente cohesivo cuando lleva a cabo solo una tarea dentro del procedimiento y requiere poca interacción con el resto de los procedimientos. De lo contrario, es poco cohesivo cuando realiza tareas muy diferentes o sin relación entre ellas.
   * Tipo de Cohesión:
     * Funcional: Cuando las sentencias de un mismo módulo están relacionadas en el desarrollo de una única función (alta cohesión).
     * Coincidental (Casual): Cuando las tareas llevadas a cabo no están relacionadas o tienen poca relación (baja cohesión).
@@ -97,11 +102,14 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
     * Temporal: Cuando las sentencias deben ejecutarse en el mismo intervalo de tiempo.
     * Procedimental: Cuando las sentencias tienen que ejecutarse en un orden específico.
     * Comunicacional: Cuando los elementos de procesamiento se centran en los datos de entrada y salida.
-* Acoplamiento: Es la medida de interconexión entre los módulos. Existen diferentes niveles de acoplamiento:
+
+**Acoplamiento:** Es la medida de interconexión entre los módulos. Existen diferentes niveles de acoplamiento:
     * Bajo: Acoplamiento de datos o de marca.
     * Moderado: Acoplamiento de control.
     * Alto: Acoplamiento común. externo o de contenido.
-* Refinamiento: El refinamiento es un proceso de elaboración. Con la abstracción son conceptos complementarios. La abstracción permite especificar procedimientos y datos sin considerar detalles de grado menor. El refinamiento ayuda a revelar los detalles de grado menor mientras se realiza el diseño.
-* Refactoring: Es una técnica de reorganización que simplifica el diseño de un componente sin cambiar su función o comportamiento. Cuando se refactoriza se busca redudancias, elementos innecesarios, algoritmos o estructuras de datos que no aplican.
+
+**Refinamiento:** El refinamiento es un proceso de elaboración. Con la abstracción son conceptos complementarios. La abstracción permite especificar procedimientos y datos sin considerar detalles de grado menor. El refinamiento ayuda a revelar los detalles de grado menor mientras se realiza el diseño.
+
+**Refactoring:** Es una técnica de reorganización que simplifica el diseño de un componente sin cambiar su función o comportamiento. Cuando se refactoriza se busca redudancias, elementos innecesarios, algoritmos o estructuras de datos que no aplican.
 
 ***
