@@ -68,7 +68,7 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
 
 5. Uniformidad e integración.
 
-6. Admitir cambios.
+6. Deberá Admitir cambios.
 
 7. Deberá estructurarse para degradarse poco a poco, incluso cuando se enfrenta con datos, sucesos o condiciones de operaciones aberrantes.
 
@@ -95,7 +95,7 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
 **Independencia Funcional:** Se mide mediante cohesión y el acoplamiento entre los módulos. Se busca alta cohesión y bajo acoplamiento.
 
 **Cohesión** (Coherente): Un módulo es altamente cohesivo cuando lleva a cabo solo una tarea dentro del procedimiento y requiere poca interacción con el resto de los procedimientos. De lo contrario, es poco cohesivo cuando realiza tareas muy diferentes o sin relación entre ellas.
-  * Tipo de Cohesión:
+  * **Tipo de Cohesión**:
     * Funcional: Cuando las sentencias de un mismo módulo están relacionadas en el desarrollo de una única función (alta cohesión).
     * Coincidental (Casual): Cuando las tareas llevadas a cabo no están relacionadas o tienen poca relación (baja cohesión).
     * Lógica: Cuando las sentencias se relacionan lógicamente.
