@@ -83,7 +83,8 @@ Describe la forma de comunicación dentro del mismo sistema, con otros sistemas 
 1. Procedimental: Secuencia de instrucciones que tienen una funcionalidad específica. 
       Ej. Una función o procedimiento.
 2. De Datos: Colección de datos que definen un objeto real. Por ejemplo, un registro que representa a una persona.
-****Arquitectura: Es la estructura general del software y las formas en que proporciona una integridad conceptual para un sistema.
+
+**Arquitectura:** Es la estructura general del software y las formas en que proporciona una integridad conceptual para un sistema.
 **Patrones:** Describe una estructura de diseño que resuelve un problema de diseño particular dentro de un contexto específico.
 **Modularidad:** El software se divide en componentes nombrados y abordados por separado, llamados frecuentemente módulos, que se integran para satisfacer los requisitos del problema.
 **Ocultamiento de información:** La información que esta dentro de un módulo no es accesible a otros que no la necesiten. Con esto se mantiene la independencia de los mismos.
